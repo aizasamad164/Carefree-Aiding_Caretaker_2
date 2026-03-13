@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "DSA_Carefree", "DSA_Carefree.pyproj", "{18C8D088-9982-4AA4-ABAC-CB256EF56789}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{18C8D088-9982-4AA4-ABAC-CB256EF56789}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18C8D088-9982-4AA4-ABAC-CB256EF56789}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7520A25C-1DC1-4A8C-AA56-1A06B8F98E4E}
+	EndGlobalSection
+EndGlobal
